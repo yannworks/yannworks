@@ -15,6 +15,10 @@
   </tr>
 </table>
 
+<p>
+  <img src="pictures/dots.svg" width="100%" alt="My days on GitHub, drawn as dots like the land on the globe. The busiest one is red and has two sleepy eyes.">
+</p>
+
 also here:
 
 - [**aios-starter**](https://github.com/yannworks/aios-starter): a memory for your ai agent, in plain text files

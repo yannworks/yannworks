@@ -1,0 +1,24 @@
+name: dots
+
+# Draws pictures/dots.svg again every night, and saves it if a day changed.
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: node dots.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "dots" && git push
