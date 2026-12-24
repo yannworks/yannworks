@@ -25,4 +25,4 @@ also here:
 - [**night-desk**](https://github.com/yannworks/night-desk): a pixel art night desk for the claude app
 - [**yannworks.github.io**](https://github.com/yannworks/yannworks.github.io): the code of my site. point at "france"
 
-say hi on [x](https://x.com/yannworks)
+say hi on [x](https://x.com/yannworks), or write to me at [yann.work@proton.me](mailto:yann.work@proton.me)
